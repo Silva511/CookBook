@@ -38,6 +38,6 @@ app/src/main/java/com/example/cookbookapp/
 
 ## Autor
 
-**Evandro Rocha** — [GitHub](https://github.com/Silva511) · [LinkedIn](https://www.linkedin.com/in/evandro-rocha-2559bb34b)
-**Neyvaldo Gomes**
-**Ivanilson Graça**
+-**Evandro Rocha** — [GitHub](https://github.com/Silva511) · [LinkedIn](https://www.linkedin.com/in/evandro-rocha-2559bb34b)
+-**Neyvaldo Gomes**
+-**Ivanilson Graça**
